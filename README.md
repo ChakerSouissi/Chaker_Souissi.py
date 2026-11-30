@@ -91,6 +91,7 @@ Upside Moyen (%)                                                     47.88      
 ```
 <img width="991" height="498" alt="image" src="https://github.com/user-attachments/assets/13a251a4-1be4-4736-925e-c9814ba3646b" />
 
-## 4. [`Phoenix Autocall.py`]- Structured Product Pricing: Phoenix Autocall
+## 4. [`Phoenix Autocall.py`](Phoenix%20Autocall.py)- Structured Product Pricing: Phoenix Autocall
+
 <img width="527" height="201" alt="image" src="https://github.com/user-attachments/assets/f5f8a276-84d4-49c0-b757-9a7cdbd652b3" />
 
