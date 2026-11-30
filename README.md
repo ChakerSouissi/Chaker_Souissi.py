@@ -2,7 +2,7 @@
 
 Three quantitative finance projects in Python. Below is the output obtained by running each script (Python 3, pandas / numpy / matplotlib / seaborn).
 
-## 1. [`Chaker_Souissi.py`](Chaker_Souissi.py) — Euro Stoxx 50 analysis
+## 1. [`Chaker_Souissi.py`](Chaker_Souissi.py) - Euro Stoxx 50 analysis
 
 - **Graph 1 — Analyst upside vs. BEst P/E ratio:** a regression with a negative slope. The higher the P/E, the lower the upside expected by analysts.
   <img width="1389" height="787" alt="image" src="https://github.com/user-attachments/assets/5959e9c3-7c7d-40e2-9f40-e0a4833793d4" />
@@ -90,3 +90,7 @@ PEG Médian                                                            0.69     
 Upside Moyen (%)                                                     47.88                            32.04
 ```
 <img width="991" height="498" alt="image" src="https://github.com/user-attachments/assets/13a251a4-1be4-4736-925e-c9814ba3646b" />
+
+## 4. [`Phoenix Autocall.py`](Phoenix Autocall.py) - Structured Product Pricing: Phoenix Autocall
+<img width="527" height="201" alt="image" src="https://github.com/user-attachments/assets/f5f8a276-84d4-49c0-b757-9a7cdbd652b3" />
+
